@@ -7,6 +7,7 @@
 * Save image with caption text
 * Move logic to utilities.py
 * Deal with viewport of SVG so that extra white space is gone & caption looks good
+* Maximum caption length bug
 
 
 ### Reach Goals
