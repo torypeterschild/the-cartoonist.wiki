@@ -1,9 +1,8 @@
 ### Next up
 
-1. Print image and caption (render specific choices to template)
-2. Start generating different images
-3. Start generating original images
-4. Add randomness to slant of caption text
+1. Add randomness to caption tilt
+2. Start generating different / original images
+3. Resolve screencap issue
 
 ***
 
@@ -28,3 +27,4 @@
 * Restructure files to meet Flask standards
 * Render caption text on slant
 * Deal with viewport of SVG so that extra white space is gone & caption looks good
+* Print image and caption (render specific choices to template)
