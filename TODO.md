@@ -1,8 +1,9 @@
 ### Next up
 
 1. Clicking 'dog' or 'other' should take you directly to input page
-1. Start generating different / original images
-2. Resolve screencap issue
+2. Start generating different / original images
+3. Allow user to switch image after caption is generated?
+4. Resolve screencap issue
 
 ***
 
