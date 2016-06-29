@@ -4,6 +4,7 @@
 2. Start generating different / original images
 3. Allow user to switch image after caption is generated?
 4. Resolve screencap issue
+5. Make animation infinite
 
 ***
 
