@@ -1,8 +1,7 @@
 ### Next up
 
-1. 
-2. Start generating different / original images
-3. Resolve screencap issue
+1. Start generating different / original images
+2. Resolve screencap issue
 
 ***
 
