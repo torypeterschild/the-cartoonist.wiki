@@ -20,6 +20,8 @@
 ***
 - Maximum caption length bug
 - Save image page should render exactly what was on cartoon.html (not recalculate tilt or change points of SVG path)
+- Punctuation bug ("Hon" doesn't include "Hon,")
+- Caps bug ("hon" doesn't include "Hon")
 
 ### Done
 
