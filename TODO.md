@@ -20,6 +20,7 @@
 - Create glyphs for : and ;
 - Save image with caption text
 - Move logic to utilities.py
+- Reorganize assets
 
 **Next**
 ***
