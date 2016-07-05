@@ -25,23 +25,19 @@ TODO WEEK OF JULY 5
 - Save image with caption text
 - Move logic to utilities.py
 
-### Week 7
-1. Work on image generation
-
 NEXT
 ***
 
 - generate original text
 
-### bugs
+BUGS
 ***
 - Maximum caption length bug
 - Save image page should render exactly what was on cartoon.html (not recalculate tilt or change points of SVG path)
 - Punctuation bug ("Hon" doesn't include "Hon,")
 - Caps bug ("hon" doesn't include "Hon")
 
-### Done
-
+Done
 ***
 
 * Fix thicker letters in font
