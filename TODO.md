@@ -1,10 +1,23 @@
-### Next up
+TODO WEEK OF JULY 5
+***
 
-1. Clicking 'dog' or 'other' should take you directly to input page
-2. Start generating different / original images
-3. Allow user to switch image after caption is generated?
-4. Resolve screencap issue
-5. Make animation infinite
+- Clicking 'dog' or 'other' should take you directly to input page
+- Start generating different / original images
+- Allow user to switch image after caption is generated?
+- Resolve screencap issue
+- Make animation infinite
+- figure out how to properly structure js files (main method?? Split up into multiple files?)
+- complete hair
+- fix bug where eyes are sometimes below face
+- fix caption overlap bug
+- fix caption length bug
+- add other shapes?
+- animate hair?
+- square face?
+- file of SVG paths to choose from? (Clean up paths? Make into objects? Json objects?)
+- get some more shapes from original cartoons, simplify paths, add noise
+- make eyelashes curves sometimes
+
 
 ***
 
@@ -12,11 +25,13 @@
 - Save image with caption text
 - Move logic to utilities.py
 
-### Week 6
+### Week 7
 1. Work on image generation
 
-### Week 7
-1. Work on text generation
+NEXT
+***
+
+- generate original text
 
 ### bugs
 ***
