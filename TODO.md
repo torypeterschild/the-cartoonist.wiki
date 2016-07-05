@@ -1,4 +1,4 @@
-TODO WEEK OF JULY 5
+**WEEK OF JULY 5**
 ***
 
 - Clicking 'dog' or 'other' should take you directly to input page
@@ -21,18 +21,18 @@ TODO WEEK OF JULY 5
 - Save image with caption text
 - Move logic to utilities.py
 
-NEXT
+**Next**
 ***
 - generate original text
 
-BUGS
+**BUGS**
 ***
 - Maximum caption length bug
 - Save image page should render exactly what was on cartoon.html (not recalculate tilt or change points of SVG path)
 - Punctuation bug ("Hon" doesn't include "Hon,")
 - Caps bug ("hon" doesn't include "Hon")
 
-Done
+**Done**
 ***
 
 * Fix thicker letters in font
