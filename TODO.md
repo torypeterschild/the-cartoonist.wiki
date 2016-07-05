@@ -17,17 +17,12 @@ TODO WEEK OF JULY 5
 - file of SVG paths to choose from? (Clean up paths? Make into objects? Json objects?)
 - get some more shapes from original cartoons, simplify paths, add noise
 - make eyelashes curves sometimes
-
-
-***
-
 - Create glyphs for : and ;
 - Save image with caption text
 - Move logic to utilities.py
 
 NEXT
 ***
-
 - generate original text
 
 BUGS
