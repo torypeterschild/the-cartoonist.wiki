@@ -1,0 +1,4 @@
+- Synonyms
+- Sentiment analysis
+- Generating facial features with sentiment analysis in mind
+- Captions using different writing influences
