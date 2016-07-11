@@ -1,7 +1,8 @@
-**Week of July 5**
+**Week of July 11**
 ***
 
-- Resolve screencap issue
+- Make homepage
+- Clean up functions for different face shapes and create function to call them randomly
 - Work on animation
 - complete hair
 - fix caption overlap bug
@@ -13,8 +14,10 @@
 - Mouth
 - Ears
 - Cheeks
+- Nose
 - Create glyphs for : and ;
 - Save image with caption text / work on module for saving to filesystem
+- Resolve screencap issue
 - Reorganize assets
 
 **Next**
