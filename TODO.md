@@ -2,14 +2,10 @@
 ***
 
 - Make homepage
-- Clean up functions for different face shapes and create function to call them randomly
 - Work on animation
-- complete hair
+- Add styles of hair
 - fix caption overlap bug
 - Work on drawing different shapes / perfecting shapes
-- Hair
-- Fix eyes, pupils
-- Eyelashes
 - Eyebrows
 - Mouth
 - Ears
@@ -30,7 +26,7 @@
 - Punctuation bug ("Hon" doesn't include "Hon,")
 - Caps bug ("hon" doesn't include "Hon")
 - Caption overlap bug
-- Eyes appearing below face
+- Eyes sometimes appear a little too far to the right (need to adjust the translation of both eyes)
 
 **Done**
 ***
@@ -50,3 +46,7 @@
 * fix bug where eyes are sometimes below face
 * file of SVG paths to choose from? (Clean up paths? Make into objects? Json objects?)
 * Move logic to utilities.py
+* Clean up functions for different face shapes and create function to call them randomly
+* Hair
+* Fix eyes, pupils
+* Eyelashes
