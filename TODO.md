@@ -3,14 +3,11 @@
 
 - Make homepage
 - Work on animation
-- Add styles of hair
 - fix caption overlap bug
 - Work on drawing different shapes / perfecting shapes
 - Eyebrows
-- Mouth
 - Ears
 - Cheeks
-- Nose
 - Create glyphs for : and ;
 - Save image with caption text / work on module for saving to filesystem
 - Resolve screencap issue
@@ -50,3 +47,6 @@
 * Hair
 * Fix eyes, pupils
 * Eyelashes
+* Add styles of hair
+* Nose
+* Mouth
