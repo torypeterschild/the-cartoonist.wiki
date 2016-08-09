@@ -1,29 +1,14 @@
-**Week of July 11**
+**Week of August 9 and beyond**
 ***
 
-- Make homepage
-- Work on animation
-- fix caption overlap bug
-- Work on drawing different shapes / perfecting shapes
 - Eyebrows
 - Ears
 - Cheeks
-- Create glyphs for : and ;
-- Save image with caption text / work on module for saving to filesystem
-- Resolve screencap issue
-- Reorganize assets
-
-**Next**
-***
-- generate original text
+- Database and saving capability
 
 **Bugs**
 ***
-- Save image page should render exactly what was on cartoon.html (not recalculate tilt or change points of SVG path)
-- Punctuation bug ("Hon" doesn't include "Hon,")
-- Caps bug ("hon" doesn't include "Hon")
-- Caption overlap bug
-- Eyes sometimes appear a little too far to the right (need to adjust the translation of both eyes)
+- Invalid SVG path once in a while
 
 **Done**
 ***
