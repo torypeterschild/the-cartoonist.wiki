@@ -2,11 +2,6 @@
 
 *** 
 
-* Improve font
-* Make input look nice
-* Refine corpus
-* Bootstrap
+* Improve font (need to add glyphs for colon, semicolon)
+* Add to corpus
 * Filesaver.js?
-* Convert svg to png/jpg before download
-* Markov chain text generation
-* Improve input validation
