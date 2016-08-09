@@ -5,6 +5,7 @@
 - Ears
 - Cheeks
 - Database and saving capability
+- Use sentiment analysis in feature generation
 
 **Bugs**
 ***
